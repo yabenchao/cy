@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的個人網站</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <!-- ✏️ 改這裡：用暱稱，不要放真實姓名 -->
+      <a class="brand" href="#top">我的暱稱</a>
+      <nav>
+        <a href="#about">關於我</a>
+        <a href="#works">作品</a>
+        <a href="#hobby">興趣</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div class="hero-text">
+        <!-- ✏️ 改這裡：喜歡的幾個關鍵字，用 • 分開 -->
+        <p class="roles">學生 • 學寫網頁 • 愛＿＿＿</p>
+        <!-- ✏️ 改這裡：用暱稱，不要放真實姓名 -->
+        <h1>我的暱稱</h1>
+        <!-- ✏️ 改這裡：用一句話介紹自己 -->
+        <p class="lead">一句話介紹我自己。</p>
+      </div>
+      <!-- ✏️ 改這裡：換成你自己的照片檔名（例如 photo.jpg），要跟 GitHub 上的一模一樣 -->
+      <img class="avatar" src="photo.svg" alt="我的照片">
+    </section>
+
+    <section class="block" id="about">
+      <div class="wrap">
+        <p class="eyebrow">ABOUT</p>
+        <h2>關於我</h2>
+        <!-- ✏️ 改這裡：寫 2～3 句話 -->
+        <p class="body">我現在是國中生，正在學寫網頁。這是我做的第一個個人網站。</p>
+      </div>
+    </section>
+
+    <section class="block" id="works">
+      <div class="wrap">
+        <p class="eyebrow">WORKS</p>
+        <h2>我做過的作品</h2>
+        <!-- ✏️ 改這裡：在青少年工作坊，在小英老師、亞莉老師的帶領下，你做過什麼？
+             不想寫程式相關的，也可以寫跟你的興趣有關的作品。每個 <li> 是一個作品，不夠就複製一個 -->
+        <ul class="works">
+          <li><b>作品名稱</b><span>用一句話說明這個作品是什麼，你做了哪一部分。</span></li>
+          <li><b>作品名稱</b><span>有網址的話，可以像這樣放連結 <a href="https://example.com">看作品</a></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="hobby">
+      <div class="wrap">
+        <p class="eyebrow">INTEREST</p>
+        <h2>我的興趣</h2>
+        <!-- ✏️ 改這裡：你的興趣是什麼？為什麼喜歡？ -->
+        <p class="body">我的興趣是＿＿＿＿。我喜歡它，因為＿＿＿＿。</p>
+        <figure>
+          <!-- ✏️ 改這裡：換成你在發揮這個興趣時拍的照片（例如 hobby.jpg），要跟 GitHub 上的一模一樣 -->
+          <img src="hobby.svg" alt="我拍的照片">
+          <!-- ✏️ 改這裡：用一句話說明這張照片 -->
+          <figcaption>這張照片是在＿＿＿＿拍的。</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p id="visitText"></p>
+      <div class="themes">
+        <span>換個顏色：</span>
+        <button type="button" data-theme="blue"   aria-label="藍色"></button>
+        <button type="button" data-theme="green"  aria-label="綠色"></button>
+        <button type="button" data-theme="orange" aria-label="橘色"></button>
+        <button type="button" data-theme="pink"   aria-label="粉色"></button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
